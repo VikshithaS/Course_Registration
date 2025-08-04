@@ -1,0 +1,64 @@
+/* Page background with attractive radiant gradient */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #dfe9f3, #ffffff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Stylish container box */
+.form-container {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(6px);
+  width: 320px;
+}
+
+/* Input Styling */
+.myinput {
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1.5px solid #bbb;
+  width: 100%;
+  box-sizing: border-box;
+  background: #f9faff; /* soft light blue background */
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  font-size: 1rem;
+}
+
+.myinput:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.5);
+  outline: none;
+}
+
+/* Button Styling */
+button {
+  padding: 10px 16px;
+  border: none;
+  background: linear-gradient(135deg, #0066ff, #0047b3);
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 3px 6px rgba(0, 70, 179, 0.4);
+  width: 100%;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #0047b3, #002f7a);
+  box-shadow: 0 4px 8px rgba(0, 47, 122, 0.6);
+}
+
+button:active {
+  transform: scale(0.97);
+}
